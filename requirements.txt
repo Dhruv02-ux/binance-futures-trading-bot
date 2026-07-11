@@ -1,0 +1,4 @@
+These libraries are necessary to run the project.
+
+python-binance
+python-dotenv

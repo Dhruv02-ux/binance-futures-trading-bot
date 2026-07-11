@@ -1,0 +1,8 @@
+2026-07-11 13:45:13,571 - INFO - Sending Order -> Symbol: BTCUSDT, Side: BUY, Type: MARKET, Qty: 0.002, Price: None
+2026-07-11 13:45:15,868 - ERROR - Binance API Error: Signature for this request is not valid. (Code: -1022)
+2026-07-11 13:47:54,983 - INFO - Sending Order -> Symbol: BTCUSDT, Side: BUY, Type: MARKET, Qty: 0.002, Price: None
+2026-07-11 13:47:55,782 - ERROR - Binance API Error: Signature for this request is not valid. (Code: -1022)
+2026-07-11 13:51:22,198 - INFO - Sending Order -> Symbol: BTCUSDT, Side: BUY, Type: MARKET, Qty: 0.002, Price: None
+2026-07-11 13:51:23,229 - INFO - Success Response -> OrderID: 20864446259, Status: NEW
+2026-07-11 13:52:26,890 - INFO - Sending Order -> Symbol: BTCUSDT, Side: SELL, Type: LIMIT, Qty: 0.002, Price: 65000.0
+2026-07-11 13:52:27,699 - INFO - Success Response -> OrderID: 20864637826, Status: NEW
